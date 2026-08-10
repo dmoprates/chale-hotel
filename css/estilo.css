@@ -1,0 +1,17 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Work+Sans:wght@300;400;500;600&display=swap');
+
+:root {
+	--floresta: #1D2A20;
+	--floresta-2: #263626;
+	--musgo: #4B5D44;
+	--papel: #F7F3E8;
+	--papel-2: #EFE9D8;
+	--pedra: #83795F;
+	--ambar: #C98A3B;
+	--ambar-escuro: #A96F2A;
+	--tinta: #24231D;
+
+	--display: 'Fraunces', Georgia, serif;
+	--corpo: 'Work Sans', 'Helvetica Neue', Arial, sans-serif;
+}
+
