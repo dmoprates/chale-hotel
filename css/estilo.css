@@ -15,3 +15,150 @@
 	--corpo: 'Work Sans', 'Helvetica Neue', Arial, sans-serif;
 }
 
+* {
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+}
+
+html {
+	scroll-behavior: smooth;
+}
+
+body {
+	font-family: var(--corpo);
+	background: var(--papel);
+	color: var(--tinta);
+	-webkit-font-smoothing: antialiased;
+}
+
+a {
+	text-decoration: none;
+	color: inherit;
+}
+
+ul {
+	list-style: none;
+}
+
+img,
+svg {
+	display: block;
+	max-width: 100%;
+}
+
+.envolucro {
+	max-width: 1180px;
+	margin: 0 auto;
+	padding: 0 32px;
+}
+
+.rotulo {
+	font-family: var(--corpo);
+	font-size: 0.72rem;
+	letter-spacing: 0.18em;
+	text-transform: uppercase;
+	color: var(--ambar);
+	font-weight: 600;
+}
+
+a:focus-visible,
+button:focus-visible {
+	outline: 2px solid var(--ambar);
+	outline-offset: 3px;
+}
+/* HEADER */
+#topo {
+	position: sticky;
+	top: 0;
+	z-index: 50;
+	background: var(--floresta);
+	border-bottom: 1px solid rgba(247, 243, 232, 0.08);
+}
+
+#conteudo-topo {
+	max-width: 1180px;
+	margin: 0 auto;
+	padding: 18px 32px;
+	display: flex;
+	align-items: center;
+	justify-content: space-between;
+	gap: 24px;
+}
+
+.logo {
+	display: flex;
+	align-items: center;
+	gap: 10px;
+	color: var(--papel);
+}
+
+.logo .marca-icone {
+	width: 30px;
+	height: 22px;
+	color: var(--ambar);
+}
+
+.logo .marca-texto {
+	font-family: var(--display);
+	font-size: 1.3rem;
+	font-weight: 500;
+	letter-spacing: 0.01em;
+}
+
+#menu {
+	display: flex;
+	align-items: center;
+	gap: 32px;
+}
+
+#navegacao {
+	display: flex;
+	gap: 28px;
+}
+
+#navegacao a {
+	font-size: 0.82rem;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	color: var(--papel-2);
+	padding: 6px 2px;
+	border-bottom: 1px solid transparent;
+	transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+#navegacao a:hover,
+#navegacao a:focus-visible {
+	color: var(--ambar);
+	border-color: var(--ambar);
+}
+
+.reserva {
+	background: var(--ambar);
+	color: var(--floresta);
+	font-size: 0.78rem;
+	font-weight: 600;
+	letter-spacing: 0.04em;
+	text-transform: uppercase;
+	padding: 11px 20px;
+	border-radius: 2px;
+	transition: background 0.2s ease;
+	white-space: nowrap;
+}
+
+.reserva:hover,
+.reserva:focus-visible {
+	background: var(--ambar-escuro);
+}
+
+.menu-locais {
+	font-size: 0.72rem;
+	color: rgba(247, 243, 232, 0.55);
+	letter-spacing: 0.03em;
+}
+
+.botao-menu {
+	display: none;
+}
+
+
